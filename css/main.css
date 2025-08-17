@@ -1,0 +1,236 @@
+:root{
+  --site-color-01:blue;
+}
+html{
+  font-size: 62.5%;
+}
+
+.wrapper-main {
+  width: 1000px;
+  margin: 0 auto;
+
+}
+
+h1 {
+  font-size: 5rem;
+  line-height: 1.5rem;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+
+p {
+  font-size: 1.5rem;
+  line-height: 2.8rem;
+  color: white;
+  font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body {
+  background-color: #1e1e1e;
+}
+
+a{
+  cursor: pointer;
+}
+
+.header-main {
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  justify-content:space-between;
+  z-index: 1000;
+}
+
+
+.head-main-logo{
+  width: fit-content;
+  height: 100%;
+  background-color: #fff;
+  display: flex;
+
+}
+
+.head-main-logo img{
+  height: 50px;
+  padding-left: 60px;
+  align-self: center;
+}
+
+.header-main-nav{
+  width: fit-content;
+  height: 100%;
+  background-color: #fff;
+
+}
+
+.header-main-nav ul{
+  margin-left: 30px;
+  list-style: none;
+
+}
+
+.header-main-nav ul li{
+   display: inline;
+   float: left;
+ 
+}
+
+.header-main-nav ul li a{
+  padding:0 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 60px;
+  color: #000;
+  display: block;
+  height: 100%;
+
+}
+
+.header-main-nav ul li a:hover{
+  color: blue;
+
+}
+
+.header-main-socialmedia{
+  width: fit-content;
+  height: 100%;
+  background-color: #fff;
+ padding-right: 60px;
+ display: flex;
+ align-items: center;
+ column-gap: 10px;
+
+}
+
+.Youtube {
+  width: 20px;
+  height: 20px;
+  background-image: url(../img/youtube.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.Itch {
+  width: 20px;
+  height: 20px;
+  background-image: url(../img/itch.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/*footer*/
+.footer-main {
+  width: 100%;
+  padding: 30px 0;
+  background-color: #000;
+}
+
+.footer-main-flex {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer-sitemap {
+  display: flex;
+  flex-wrap: wrap;
+  color: #fff;
+  max-width: 1200px;
+  width: 100%;
+  justify-content: space-between;
+  gap: 40px; /* Adds spacing between columns */
+  padding: 0 20px;
+}
+
+.footer-column {
+  flex: 1 1 300px;
+  min-width: 200px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+
+
+/* for celphon format */
+@media only screen and (max-width : 600px){
+
+  .wrapper-main {
+    width: 80%;
+  }
+
+  .header-main {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    justify-content:space-between;
+    z-index: 1000;
+  }
+  
+  
+  .head-main-logo{
+    width: fit-content;
+    height: 100%;
+    padding-left: 10px;
+    background-color: #fff;
+  
+  }
+  .head-main-logo img{
+    height: 50px;
+    padding-left: 10px;
+    align-self: center;
+  }
+  .header-main-nav{
+    display: none;
+
+  }
+  
+  .header-main-socialmedia{
+   padding-right: 20px;
+  }
+
+
+  footer-main {
+    width: 100%;
+    padding: 30px 0;
+    background-color: #000;
+  }
+  
+  
+  .footer-sitemap ul:nth-child(1),
+  .footer-sitemap ul:nth-child(2),
+  .footer-sitemap ul:nth-child(3){
+    flex-basis:100% ;
+    text-align: center;
+  }
+  
+  
+
+
+}

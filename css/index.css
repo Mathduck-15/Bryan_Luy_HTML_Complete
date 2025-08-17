@@ -1,0 +1,344 @@
+main {
+    position: relative; 
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-image:url(../img/coverPhoto.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    
+}
+
+
+main::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Adjust opacity here */
+    z-index: 0;
+}
+
+main .main-quotes {
+    position: relative;
+    padding-top:30 ;
+    margin-top: calc(5vh - 5px);
+    z-index: 1;
+}
+
+.main-quotes p{
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 8.7rem;
+    line-height: 106px;
+    text-align: center;
+    margin: 0 auto;
+    text-transform: uppercase;
+    text-shadow: -2px 2px 4px #000;
+
+} 
+
+.main-quotes .author {
+    font-size: 3.3rem;
+    padding-right: 50px;
+    text-align: right;       
+    display: block;         
+    margin-top: 20px;       
+}
+
+/* category section below*/
+
+.index-category{
+    width: 100%;
+    padding: 60px 0;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+
+.index-category p{
+    color: #111;
+    text-align: center;
+    padding-bottom: 40px;
+    flex-basis: 100%;
+    text-transform: uppercase;
+    font-size: 2.8rem;
+
+}
+
+.index-category-box {
+    width: 220px;
+    height: 120px;
+    background-color:#111;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+
+}
+
+.index-category-box:nth-child(2){
+    background-image: url(../img/category/Game.jpg)
+}
+
+.index-category-box:nth-child(3){
+    background-image: url(../img/category/Osint.jpg)
+}
+
+.index-category-box:nth-child(4){
+    background-image: url(../img/category/video.jpg)
+}
+
+.index-category-box:nth-child(5){
+    background-image: url(../img/category/robotics.jpg)
+}
+
+
+.Dark-Overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #000;
+    opacity: 0.5;
+    transition: all ease-in-out 200ms;
+
+}
+
+.index-category-box:hover .Dark-Overlay{
+    opacity: 0;
+
+}
+
+.index-category-box h3{
+    font-size:2.9rem;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 24px;
+    text-align: center;
+    text-shadow: -2px 2px 4px #000;
+    color: #fff;
+    z-index: 100;
+}
+
+
+.index-about-text p{
+    text-align: justify;
+}
+
+/*about section tag */
+
+.index-about {
+    width: 100%;
+    padding: 60px 0 ;
+    background-color: #1f1e1e;
+}
+
+.index-about-flex{
+    display: flex;
+    align-items: center;
+    column-gap: 60px;
+    justify-content: center;
+}
+
+.index-about-img {
+    border-radius: 300px;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    
+}
+
+.index-about-text {
+    flex-basis: 455px;
+}
+
+.index-about-text h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:  3rem;
+    flex-basis: 455px;
+    color: #fff;
+}
+
+.index-about-text a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.8rem;
+    display: block;
+    height:36px;
+    line-height: 36px;
+    background-color: #fff;
+    padding: 0 20px;
+    width: fit-content;
+    border-radius: 36px;
+}
+
+.index-about-text a:hover{
+    transition: all ease-in-out 200ms;
+    background-color: #7c7272;
+}
+
+
+
+.index-about-skill{
+    flex-basis: 350px;
+
+}
+
+.index-about-skill-bar{
+    width: 100%;
+    height: 20px;
+    border: 4px solid #fff;
+
+}
+
+
+.index-about-skill-bar-fill{
+    height: 100%;
+    background-color: darkblue;
+}
+
+.htmlcss{
+    width: 40%;
+}
+
+.java{
+    width: 60%;
+}
+
+.mysql{
+    width: 50%;
+}
+
+.python{
+    width: 50%;
+}
+.sqlite{
+    width: 60%;
+}
+
+.gdscript{
+    width: 60%;
+}
+
+.javascript{
+    width: 20%;
+}
+
+
+.Skills{
+    padding-top:10px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:  3rem;
+    flex-basis: 455px;
+    color: #fff;
+}
+
+/* for celphon format */
+@media only screen and (max-width : 600px){
+    main {
+        align-items: flex-end;
+        padding-bottom: 10vh;
+    }
+    
+
+    .main-quotes p{
+        font-size: 2.7rem;
+    } 
+
+    .main-quotes .author {
+        font-size: 1.3rem;     
+        margin-top: 1px;       
+    }
+
+
+    .index-category{
+        width: 100%;
+        padding: 40px 20px;
+        row-gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    
+    .index-category p{
+        padding-bottom: 20px;
+    }
+    
+    .index-category-box {
+        width: 100%;
+        height: 160px;
+        background-color:#111;
+    }
+
+    .index-about {
+        width: 100%;
+        padding: 60px 0 ;
+        background-color: #1f1e1e;
+    }
+    
+    .index-about-flex{
+        flex-wrap:wrap ;
+    }
+    
+    .index-about-img {
+        border-radius: 300px;
+        width: 60%;
+        
+    }
+    
+    .index-about-text h2{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:  3rem;
+        flex-basis: 455px;
+        color: #fff;
+        text-align: center;
+        
+    }
+    .index-about-text p{
+        text-align: justify;
+    }
+    
+    
+    
+    .index-about-skill{
+        flex-basis: 350px;
+    
+    }
+    
+    .index-about-skill-bar{
+        width: 100%;
+        height: 20px;
+        border: 4px solid #fff;
+    
+    }
+    
+    .index-about-skill-bar-fill{
+        height: 100%;
+        background-color: darkblue;
+    }
+    
+    
+    .Skills{
+        padding-top:10px ;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:  3rem;
+        flex-basis: 455px;
+        color: #fff;
+    }
+    
+    
+}
+  
+
